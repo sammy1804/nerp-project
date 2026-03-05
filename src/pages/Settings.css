@@ -1,0 +1,125 @@
+.settings {
+    padding-bottom: 40px;
+}
+
+.settings-sections {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-gap);
+    max-width: 720px;
+}
+
+.settings-section {
+    padding: 0;
+}
+
+.settings-section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--color-border-light);
+    color: var(--color-text-primary);
+}
+
+.settings-section-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.settings-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--color-border-light);
+    transition: background-color 0.15s ease;
+}
+
+.settings-item:last-child {
+    border-bottom: none;
+}
+
+.settings-item:hover {
+    background-color: var(--color-bg-hover);
+}
+
+.settings-item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.settings-item-label {
+    font-size: var(--text-body-size);
+    font-weight: 500;
+    color: var(--color-text-primary);
+}
+
+.settings-item-description {
+    font-size: var(--text-meta-size);
+    color: var(--color-text-secondary);
+}
+
+/* Theme Toggle Area */
+.settings-theme-toggle {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.theme-toggle-labels {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-text-tertiary);
+}
+
+.theme-toggle-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    min-width: 36px;
+    text-align: center;
+}
+
+.theme-icon--active {
+    color: var(--color-neon-green);
+}
+
+/* Toggle Switch */
+.theme-switch {
+    position: relative;
+    width: 44px;
+    height: 24px;
+    border-radius: 999px;
+    background-color: var(--color-bg-elevated);
+    border: 1px solid var(--color-border);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.theme-switch--dark {
+    background-color: var(--color-neon-green);
+    border-color: var(--color-neon-green);
+}
+
+.theme-switch-knob {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: var(--color-text-primary);
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.theme-switch--dark .theme-switch-knob {
+    left: 22px;
+    background-color: var(--color-bg-primary);
+}

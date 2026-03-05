@@ -1,0 +1,209 @@
+.invoice-detail {
+    padding-bottom: 40px;
+}
+
+.invoice-detail-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: var(--spacing-gap);
+    align-items: flex-start;
+}
+
+/* Left Panel */
+.invoice-list-panel {
+    padding: 16px;
+    position: sticky;
+    top: 24px;
+}
+
+.invoice-list-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    padding: 0 8px;
+    margin-bottom: 12px;
+}
+
+.invoice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.invoice-list-item {
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    border: 1px solid transparent;
+}
+
+.invoice-list-item:hover {
+    background-color: var(--color-bg-hover);
+}
+
+.invoice-list-item--active {
+    background-color: var(--color-bg-elevated);
+    border-color: var(--color-neon-green);
+    box-shadow: 0 0 12px rgba(57, 255, 20, 0.06);
+}
+
+.invoice-list-item-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.invoice-list-item-id {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-text-primary);
+}
+
+.invoice-list-item-client {
+    font-size: var(--text-meta-size);
+    color: var(--color-text-secondary);
+    margin-bottom: 2px;
+}
+
+.invoice-list-item-amount {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+/* Main Panel */
+.invoice-main-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-gap);
+}
+
+.invoice-header-card {
+    padding: var(--spacing-padding);
+}
+
+.invoice-header-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.invoice-header-id {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 4px;
+}
+
+.invoice-header-client {
+    font-size: var(--text-body-size);
+    font-weight: 500;
+    color: var(--color-text-primary);
+    margin-bottom: 2px;
+}
+
+.invoice-header-meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border);
+}
+
+.invoice-header-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Line Items */
+.invoice-items-card {
+    padding: 0;
+}
+
+.invoice-items-card .nerp-table {
+    margin-bottom: 0;
+}
+
+.invoice-totals {
+    padding: 16px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    border-top: 1px solid var(--color-border);
+}
+
+.invoice-total-row {
+    display: flex;
+    gap: 48px;
+    font-size: var(--text-body-size);
+    color: var(--color-text-secondary);
+}
+
+.invoice-total-row span:last-child {
+    min-width: 100px;
+    text-align: right;
+}
+
+.invoice-total-row--bold {
+    font-weight: 600;
+    color: var(--color-text-primary);
+    padding-top: 8px;
+    border-top: 1px solid var(--color-border);
+}
+
+.invoice-total-row--balance {
+    font-weight: 600;
+    color: var(--color-neon-green);
+    font-size: 16px;
+    padding-top: 8px;
+    border-top: 1px solid var(--color-border);
+}
+
+/* Activity Log */
+.invoice-activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.invoice-activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.invoice-activity-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: var(--color-bg-elevated);
+    border: 1px solid var(--color-border-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-secondary);
+    flex-shrink: 0;
+}
+
+.invoice-activity-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+/* CTA */
+.invoice-cta {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.invoice-cta-button {
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+}

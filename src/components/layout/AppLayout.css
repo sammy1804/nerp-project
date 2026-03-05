@@ -1,0 +1,17 @@
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--color-bg-primary);
+}
+
+.app-content {
+    flex: 1;
+    margin-left: var(--sidebar-width);
+    min-height: 100vh;
+    padding: 0 40px;
+}
+
+.app-content-inner {
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+}

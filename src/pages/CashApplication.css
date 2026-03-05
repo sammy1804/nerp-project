@@ -1,0 +1,111 @@
+.cash-application {
+    padding-bottom: 40px;
+}
+
+/* Top Metrics */
+.cash-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-gap);
+    margin-bottom: var(--spacing-gap);
+}
+
+.cash-metric-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.progress-ring {
+    flex-shrink: 0;
+}
+
+.progress-ring-text {
+    font-size: 16px;
+    font-weight: 600;
+    fill: var(--color-text-primary);
+    font-family: var(--font-family-base);
+}
+
+.cash-metric-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.cash-metric-label {
+    font-size: var(--text-body-size);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: 4px;
+}
+
+.cash-metric-detail {
+    font-size: var(--text-meta-size);
+    color: var(--color-text-secondary);
+}
+
+/* Two Column Layout */
+.cash-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-gap);
+    align-items: flex-start;
+}
+
+.cash-column-card {
+    padding: 0;
+}
+
+.cash-column-card .text-h2 {
+    padding: var(--spacing-padding);
+    padding-bottom: 0;
+}
+
+/* Match List */
+.cash-match-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.cash-match-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px var(--spacing-padding);
+    border-bottom: 1px solid var(--color-border-light);
+    transition: background-color 0.15s ease;
+}
+
+.cash-match-item:last-child {
+    border-bottom: none;
+}
+
+.cash-match-item:hover {
+    background-color: var(--color-bg-hover);
+}
+
+.cash-match-payment {
+    font-size: var(--text-body-size);
+    font-weight: 500;
+    color: var(--color-text-primary);
+    margin-bottom: 2px;
+}
+
+.cash-match-client {
+    font-size: var(--text-meta-size);
+    color: var(--color-text-secondary);
+    margin-bottom: 2px;
+}
+
+.cash-match-amount {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.cash-match-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}

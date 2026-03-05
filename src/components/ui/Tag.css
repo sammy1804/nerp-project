@@ -1,0 +1,51 @@
+.nerp-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: var(--text-meta-size);
+    font-weight: 500;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-elevated);
+    color: var(--color-text-secondary);
+}
+
+.nerp-tag-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--color-text-tertiary);
+}
+
+/* Status variants */
+.nerp-tag--success {
+    border-color: rgba(57, 255, 20, 0.2);
+    background-color: rgba(57, 255, 20, 0.08);
+    color: var(--color-neon-green);
+}
+
+.nerp-tag--success .nerp-tag-dot {
+    background-color: var(--color-neon-green);
+    box-shadow: 0 0 6px var(--color-neon-green);
+}
+
+.nerp-tag--warning {
+    border-color: rgba(255, 184, 0, 0.2);
+    background-color: rgba(255, 184, 0, 0.08);
+    color: var(--color-warning);
+}
+
+.nerp-tag--warning .nerp-tag-dot {
+    background-color: var(--color-warning);
+}
+
+.nerp-tag--error {
+    border-color: rgba(255, 68, 68, 0.2);
+    background-color: rgba(255, 68, 68, 0.08);
+    color: var(--color-error);
+}
+
+.nerp-tag--error .nerp-tag-dot {
+    background-color: var(--color-error);
+}

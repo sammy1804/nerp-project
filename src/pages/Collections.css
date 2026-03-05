@@ -1,0 +1,85 @@
+.collections {
+    padding-bottom: 40px;
+}
+
+.collections-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-gap);
+    align-items: flex-start;
+}
+
+.collections-column {
+    min-height: 300px;
+}
+
+.collections-column-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding: 0 4px;
+}
+
+.collections-column-title {
+    font-size: var(--text-body-size);
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.collections-column-count {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    background-color: var(--color-bg-elevated);
+    border: 1px solid var(--color-border-light);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.collections-column-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.collections-card {
+    padding: 16px;
+}
+
+.collections-card-client {
+    font-size: var(--text-body-size);
+    font-weight: 500;
+    color: var(--color-text-primary);
+    margin-bottom: 6px;
+}
+
+.collections-card-amount {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+}
+
+.collections-card-overdue {
+    font-size: var(--text-meta-size);
+    color: var(--color-error);
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.collections-card-due {
+    font-size: var(--text-meta-size);
+    color: var(--color-warning);
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.collections-card-action {
+    width: 100%;
+}

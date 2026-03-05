@@ -1,0 +1,51 @@
+.billing {
+    padding-bottom: 40px;
+}
+
+.billing-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-gap);
+    margin-bottom: var(--spacing-gap);
+}
+
+.billing-metric-card {
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.billing-metric-icon-wrap {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px auto;
+    border-radius: 10px;
+    background-color: var(--color-bg-elevated);
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-border-light);
+}
+
+.billing-metric-value {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    letter-spacing: -0.5px;
+}
+
+.billing-metric-label {
+    font-size: var(--text-meta-size);
+    color: var(--color-text-secondary);
+    margin-top: 4px;
+}
+
+.billing-table-card {
+    padding: 0;
+}
+
+.billing-table-header {
+    padding: var(--spacing-padding);
+    padding-bottom: 0;
+    margin-bottom: 16px;
+}
